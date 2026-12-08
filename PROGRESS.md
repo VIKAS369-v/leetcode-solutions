@@ -30,3 +30,4 @@ Update the status, date, and time taken after solving each problem.
 
 | 08/12/2026 | Binary Search | Arrays | Easy | ✅ Solved | Actual time taken |
 | 08/12/2026 | Move Zeroes | Arrays | Easy | ✅ Solved | Actual time taken |
+| 08/12/2026 | Valid Parentheses | Stack | Easy | ✅ Solved | Actual time taken |
