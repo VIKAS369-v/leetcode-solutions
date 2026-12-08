@@ -24,3 +24,4 @@
 Update the status, date, and time taken after solving each problem.
 | 08/12/2026 | Two Sum | Arrays | Easy | ✅ Solved | Your actual time |
 | 08/12/2026 | Reverse a String | Strings | Easy | ✅ Solved | Your actual time |
+| 08/12/2026 | Valid Anagram | Strings | Easy | ✅ Solved | Your actual time |
