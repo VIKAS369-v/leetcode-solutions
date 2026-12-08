@@ -27,3 +27,5 @@ Update the status, date, and time taken after solving each problem.
 | 08/12/2026 | Valid Anagram | Strings | Easy | ✅ Solved | Your actual time |
 | Actual date | Best Time to Buy and Sell Stock | Arrays | Easy | ✅ Solved | Actual time taken |
 | Actual date | Longest Common Prefix | Strings | Easy | ✅ Solved | Actual time taken |
+
+| 08/12/2026 | Binary Search | Arrays | Easy | ✅ Solved | Actual time taken |
